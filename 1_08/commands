@@ -1,0 +1,4 @@
+nano Dockerfile
+docker build -t web-server .
+docker run -t web-server
+
